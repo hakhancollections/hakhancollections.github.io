@@ -115,21 +115,6 @@ a.soc{text-decoration:none}
 .panel .row{display:flex;gap:10px;flex-wrap:wrap}
 .panel .btn{min-height:46px;padding:10px 20px;font-size:14.5px}
 
-/* domain */
-.domain{border:1.5px dashed var(--gold);border-radius:24px;padding:28px;background:linear-gradient(160deg,#10294e,#0a1c36)}
-.domain h2{font-size:clamp(26px,4.5vw,36px)}
-.domain p{color:var(--muted)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
-@media(max-width:820px){.steps{grid-template-columns:1fr}}
-.step{border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(7,20,38,.55)}
-.step b{color:var(--gold2)}
-.step p{margin:6px 0 0;font-size:14px}
-.opts{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 14px}
-.opt{min-height:50px;padding:12px 18px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);
-  font-family:inherit;font-weight:800;font-size:15px;cursor:pointer}
-.opt[aria-pressed="true"]{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231a02;border-color:var(--gold)}
-#domainMsg{font-weight:700;color:var(--gold2);min-height:24px;margin:4px 0 0}
-
 footer{margin-top:64px;border-top:1px solid var(--line);padding:34px 0 10px;text-align:center;color:var(--muted);font-size:14px}
 footer .brand{color:var(--ink)}
 footer a{color:var(--gold2);font-weight:700;text-decoration:none;padding:8px 4px;display:inline-block}
@@ -272,24 +257,7 @@ footer a{color:var(--gold2);font-weight:700;text-decoration:none;padding:8px 4px
     </div>
   </section>
 
-  <section id="domain">
-    <div class="domain">
-      <h2>Dk, Free Domain — <span class="gold">Pehle Dekho, Phir Upload</span></h2>
-      <p>Ye website abhi <b style="color:var(--ink)">preview</b> hai — pehle aap dekho, pasand aaye to free domain par upload hoga. Koi paisa nahi lagega. Teen free options hain, ek choose karo:</p>
-      <div class="steps">
-        <div class="step"><b>Step 1 — Preview (abhi)</b><p>Ye page aapke saamne hai. Design, naam, links — sab check karo.</p></div>
-        <div class="step"><b>Step 2 — Free naam choose karo</b><p>Neeche se ek free domain style select karo. Ye naam hamesha free rahega.</p></div>
-        <div class="step"><b>Step 3 — Upload</b><p>Aapke "haan" ke baad isi design ko us free domain par live kar diya jayega, aur poori detail aapko milegi.</p></div>
-      </div>
-      <div class="opts" role="group" aria-label="Free domain options">
-        <button class="opt" data-domain="hakhancollections.pages.dev" aria-pressed="false">hakhancollections.pages.dev</button>
-        <button class="opt" data-domain="hakhancollections.netlify.app" aria-pressed="false">hakhancollections.netlify.app</button>
-        <button class="opt" data-domain="hakhancollections.github.io" aria-pressed="false">hakhancollections.github.io</button>
-      </div>
-      <p id="domainMsg">Ek option tap karo, phir Pax ko bas "haan, ye wala" bolna hai. 👑</p>
-    </div>
-  </section>
-</main>
+  </main>
 
 <footer><div class="wrap">
   <div class="crest" style="margin:0 auto 10px">HK</div>
@@ -322,18 +290,7 @@ footer a{color:var(--gold2);font-weight:700;text-decoration:none;padding:8px 4px
       }else{show(v);}
     });
   });
-  var msg=document.getElementById('domainMsg');
-  document.querySelectorAll('.opt').forEach(function(el){
-    el.addEventListener('click',function(){
-      document.querySelectorAll('.opt').forEach(function(o){o.setAttribute('aria-pressed','false');});
-      el.setAttribute('aria-pressed','true');
-      var d=el.getAttribute('data-domain');
-      msg.textContent='✅ Choose kiya: '+d+' — ab Pax ko bolo "haan, '+d+' par upload karo", baaki kaam ho jayega.';
-      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('Haan Pax, VIP website '+d+' par upload karo');}
-      show('Domain choose ho gaya 👑');
-    });
-  });
-})();
+  })();
 </script>
 </body>
 </html>
