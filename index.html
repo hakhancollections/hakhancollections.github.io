@@ -296,3 +296,77 @@ footer a{color:var(--gold2);font-weight:700;text-decoration:none;padding:8px 4px
 </body>
 </html>
 <meta name="fo-verify" content="ac516735-d1e0-4958-8fce-1e70e4a4e2c1" />
+<!-- ROYAL CINEMATIC LAYER -->
+<style>
+html{scroll-behavior:smooth}
+body{animation:hkFade 1.1s ease both}
+@keyframes hkFade{from{opacity:0}to{opacity:1}}
+::selection{background:#d4af37;color:#111}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#0b0b0f}::-webkit-scrollbar-thumb{background:linear-gradient(#8a6d1f,#f5d67b,#8a6d1f);border-radius:8px}
+#hkProgress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#8a6d1f,#ffe9a8,#d4af37);z-index:9999;box-shadow:0 0 14px #d4af37}
+#hkDust{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:.75}
+#hkLoader{position:fixed;inset:0;background:radial-gradient(circle at 50% 40%,#2a2110,#050505 65%);z-index:10000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .8s ease,visibility .8s}
+#hkLoader.done{opacity:0;visibility:hidden}
+#hkLoader .crown{font-size:64px;animation:hkFloat 1.6s ease-in-out infinite;filter:drop-shadow(0 0 24px rgba(212,175,55,.8))}
+#hkLoader .name{font-family:Georgia,serif;letter-spacing:.35em;color:#f5d67b;font-size:clamp(18px,4vw,34px);text-align:center;padding:0 16px}
+#hkLoader .line{width:180px;height:2px;background:linear-gradient(90deg,transparent,#f5d67b,transparent);animation:hkPulse 1.2s ease-in-out infinite}
+@keyframes hkFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-12px) scale(1.06)}}
+@keyframes hkPulse{0%,100%{opacity:.3;transform:scaleX(.7)}50%{opacity:1;transform:scaleX(1)}}
+.vip{position:sticky!important;top:0;z-index:900!important;margin:0!important;border-radius:0!important;border-left:0!important;border-right:0!important;border-top:0!important;background:linear-gradient(110deg,#120d02,#3a2a05,#120d02,#5a4308,#120d02)!important;background-size:220% 220%!important;animation:hkVipGlow 5s ease infinite;box-shadow:0 10px 40px rgba(212,175,55,.35);overflow:hidden}
+@keyframes hkVipGlow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.vip::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,233,168,.28) 50%,transparent 70%);transform:translateX(-120%);animation:hkShine 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes hkShine{0%{transform:translateX(-120%)}55%,100%{transform:translateX(120%)}}
+.vip .in{position:relative;z-index:1;padding-top:16px!important;padding-bottom:16px!important}
+.vip h2{font-size:clamp(24px,4.5vw,42px)!important;text-shadow:0 0 26px rgba(245,214,123,.65)}
+.vip .btn,.btn{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.2,.9,.3,1.4),box-shadow .35s!important}
+.vip .btn:hover,.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 34px rgba(212,175,55,.45)!important}
+.btn::after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-130%);transition:transform .7s ease}
+.btn:hover::after{transform:translateX(130%)}
+header{position:relative!important}
+#hkMarquee{overflow:hidden;background:#0a0803;border-bottom:1px solid rgba(212,175,55,.45);padding:9px 0;position:relative;z-index:3}
+#hkMarquee .track{display:flex;gap:0;width:max-content;animation:hkScroll 26s linear infinite;color:#f5d67b;letter-spacing:.28em;font-size:12px;font-weight:700;white-space:nowrap}
+#hkMarquee span{padding:0 26px}
+@keyframes hkScroll{to{transform:translateX(-50%)}}
+.hero{position:relative;overflow:hidden}
+.hero img,.hero .hero-img{animation:hkKen 18s ease-in-out infinite alternate;will-change:transform}
+@keyframes hkKen{from{transform:scale(1) translateY(0)}to{transform:scale(1.14) translateY(-18px)}}
+.hero::after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 50% 20%,transparent 30%,rgba(0,0,0,.55) 100%);pointer-events:none}
+h1{background:linear-gradient(100deg,#fff6d8,#d4af37 35%,#fff2b8 55%,#a87f1c 75%,#ffe9a8);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:hkGold 4.5s linear infinite;filter:drop-shadow(0 6px 22px rgba(212,175,55,.35))}
+@keyframes hkGold{to{background-position:200% center}}
+.crest{animation:hkCrest 3s ease-in-out infinite}
+@keyframes hkCrest{0%,100%{box-shadow:0 0 0 rgba(212,175,55,0)}50%{box-shadow:0 0 34px rgba(212,175,55,.75)}}
+.hk-reveal{opacity:0;transform:translateY(46px) scale(.97);transition:opacity .9s ease,transform .9s cubic-bezier(.16,1,.3,1)}
+.hk-reveal.hk-in{opacity:1;transform:none}
+.card,.panel,.deal,.tile{transition:transform .45s cubic-bezier(.2,.9,.3,1.3),box-shadow .45s,border-color .45s!important;transform-style:preserve-3d}
+.card:hover,.panel:hover,.deal:hover,.tile:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 26px 55px rgba(0,0,0,.6),0 0 0 1px rgba(245,214,123,.65),0 0 38px rgba(212,175,55,.28)!important}
+.card img,.deal img{transition:transform .8s ease}
+.card:hover img,.deal:hover img{transform:scale(1.09)}
+section h2,.sec-title{position:relative}
+.float,[class*=whatsapp i]{animation:hkFloat 2.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.hk-reveal{opacity:1;transform:none}}
+</style>
+<script>
+(function(){
+var vip=document.querySelector('.vip');
+if(vip){document.body.insertBefore(vip,document.body.firstChild);
+var m=document.createElement('div');m.id='hkMarquee';
+var items='👑 ROYAL VIP DEALS ✦ UAE 🇦🇪 ✦ SAUDI 🇸🇦 ✦ SOFARA VIP ✦ HA KHAN COLLECTIONS ✦ DUBAI ✦ ';
+m.innerHTML='<div class="track"><span>'+items.repeat(4)+'</span><span>'+items.repeat(4)+'</span></div>';
+vip.after(m);}
+var loader=document.createElement('div');loader.id='hkLoader';
+loader.innerHTML='<div class="crown">👑</div><div class="name">HA KHAN COLLECTIONS</div><div class="line"></div>';
+document.body.appendChild(loader);
+setTimeout(function(){loader.classList.add('done');setTimeout(function(){loader.remove();},900);},1100);
+var bar=document.createElement('div');bar.id='hkProgress';document.body.appendChild(bar);
+addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+var targets=document.querySelectorAll('.card,.panel,.deal,.tile,section h2,.hero .wrap > *');
+targets.forEach(function(el,i){el.classList.add('hk-reveal');el.style.transitionDelay=((i%4)*90)+'ms';});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('hk-in');io.unobserve(e.target);}});},{threshold:.12});
+targets.forEach(function(el){io.observe(el);});
+if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.card').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg) translateY(-8px) scale(1.02)';});c.addEventListener('mouseleave',function(){c.style.transform='';});});}
+var cv=document.createElement('canvas');cv.id='hkDust';document.body.appendChild(cv);var ctx=cv.getContext('2d'),W,H,ps=[];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;}size();addEventListener('resize',size);
+for(var i=0;i<70;i++)ps.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*2.2+.4,s:Math.random()*.55+.15,o:Math.random()*.7+.2,p:Math.random()*6.28});
+(function draw(t){ctx.clearRect(0,0,W,H);ps.forEach(function(p){p.y-=p.s;p.x+=Math.sin(t/900+p.p)*.35;if(p.y<-6){p.y=H+6;p.x=Math.random()*W;}var tw=.45+.55*Math.abs(Math.sin(t/700+p.p));ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.29);ctx.fillStyle='rgba(245,214,123,'+(p.o*tw)+')';ctx.shadowColor='#d4af37';ctx.shadowBlur=9;ctx.fill();});requestAnimationFrame(draw);})(0);
+})();
+</script>
